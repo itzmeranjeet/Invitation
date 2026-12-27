@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanaram (Krishna) with Rinku Kumari — The Royal Wedding Invitation</title>
+    <meta name="description"
+        content="You are cordially invited to the royal wedding celebrations of Kanaram (Krishna) and Rinku Kumari from 14th to 17th February 2027 at Bhinmal, Dist. Jalore, Rajasthan. With the blessings of Smt. Bhamri Devi & Late Shree Tilaram ji Goyal.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="static/invitation/images/ganesha_clean.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cinzel:wght@400;600;700;800;900&family=Cinzel+Decorative:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Rozha+One&family=Noto+Serif+Devanagari:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="static/invitation/css/royal_wedding.css?v=2.2">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Royal Language Switcher Pill (ENG | हिन्दी) -->
+    <div class="royal-lang-pill-container" id="royalLangPill" title="भाषा बदलें / Change Language">
+        <button class="royal-lang-btn active" id="lang-pill-en" onclick="setLanguage('en')">ENG</button>
+        <span class="royal-lang-sep">|</span>
+        <button class="royal-lang-btn" id="lang-pill-hi" onclick="setLanguage('hi')">हिन्दी</button>
+    </div>
+
+    <!-- Global Scalable SVG Heart ClipPath -->
+    <svg width="0" height="0" style="position: absolute; pointer-events: none;" aria-hidden="true">
+        <defs>
+            <clipPath id="heartClip" clipPathUnits="objectBoundingBox">
+                <path
+                    d="M 0.5, 0.92 C 0.46, 0.88, 0.02, 0.54, 0.02, 0.30 C 0.02, 0.12, 0.16, 0.02, 0.32, 0.02 C 0.42, 0.02, 0.47, 0.08, 0.5, 0.16 C 0.53, 0.08, 0.58, 0.02, 0.68, 0.02 C 0.84, 0.02, 0.98, 0.12, 0.98, 0.30 C 0.98, 0.54, 0.54, 0.88, 0.5, 0.92 Z" />
+            </clipPath>
+        </defs>
+    </svg>
+
+    <!-- Royal Loading Screen -->
+    <div class="loader-wrapper">
+        <div class="loader-crest">
+            <div class="loader-spinner"></div>
+            <div class="loader-monogram">K 𑁍 R</div>
+        </div>
+        <p class="loader-text">Preparing Royal Invitation...</p>
+    </div>
+
+    <!-- ==========================================================================
+         1. 3D GRAND ROYAL VELVET ENVELOPE (SHAHI LIFAFA EXPERIENCE)
+         ========================================================================== -->
+    <!-- ==========================================================================
+         1. LUXURY HANDMADE WEDDING ENVELOPE (REFERENCE REPLICATION)
+         ========================================================================== -->
+    <!-- ==========================================================================
+         1. 3D HANDMADE LUXURY WEDDING ENVELOPE (INTERACTIVE OPENING EXPERIENCE)
+         ========================================================================== -->
+    <div id="envelope-stage" class="handmade-3d-stage">
+        <div class="envelope-stardust"></div>
+
+        <div class="handmade-envelope-wrapper" onclick="openInvitation()">
+            <div class="handmade-3d-envelope" id="handmade3dEnvelope">
+                <!-- Inner Gold/Parchment Lining -->
+                <div class="inner-envelope-lining"></div>
+
+                <!-- Invitation Card Peeking Inside & Sliding Up -->
+                <div class="handmade-card-peeking" id="handmadeCardPeeking">
+                    <div class="peeking-card-content">
+                        <img src="static/invitation/images/ganesha_clean.png" alt="Lord Ganesha"
+                            class="peeking-ganesha">
+                        <p class="peeking-invocation" data-i18n="peeking_invocation">|| SHREE GANESHAYA NAMAH ||</p>
+                        <h2 class="peeking-couple" data-i18n="peeking_couple">KANARAM &amp; RINKU</h2>
+                        <p class="peeking-tag" data-i18n="peeking_tag">The Royal Wedding Invitation</p>
+                    </div>
+                </div>
+
+                <!-- Pocket Triangular Flaps (Dark Charcoal Handmade Paper) -->
+                <div class="pocket-side pocket-left"></div>
+                <div class="pocket-side pocket-right"></div>
+                <div class="pocket-side pocket-bottom"></div>
+
+                <!-- Botanical Corner Florals (White Roses, Peonies & Gold Leaves) -->
+                <div class="envelope-floral-corner floral-bl">
+                    <img src="static/invitation/images/white_rose_gold_bouquet.png"
+                        alt="White Rose & Gold Floral Accent" class="floral-img">
+                </div>
+                <div class="envelope-floral-corner floral-tr">
+                    <img src="static/invitation/images/white_rose_gold_bouquet.png"
+                        alt="White Rose & Gold Floral Accent" class="floral-img tr-rotate">
+                </div>
+
+                <!-- 3D Top Flap (Folds Open Upwards in 3D!) -->
+                <div class="handmade-top-flap" id="handmadeTopFlap">
+                    <!-- Front face: Dark charcoal paper with "You are invited!" script -->
+                    <div class="flap-face-front">
+                        <span class="flap-calligraphy" data-i18n="flap_calligraphy">You are invited!</span>
+                    </div>
+                    <!-- Back face: Gold brocade lining revealed when flipped up -->
+                    <div class="flap-face-back"></div>
+                </div>
+
+                <!-- Authentic Molten Gold Wax Seal (image kept unchanged) -->
+                <div id="royal-wax-seal" class="handmade-vt-wax-seal"
+                    onclick="event.stopPropagation(); openInvitation();" title="Tap to Break Wax Seal & Open">
+                    <img src="static/invitation/images/gold_wax_seal_vt.png" alt="Royal Wax Seal" class="wax-seal-img">
+                    <div class="seal-halo-pulse"></div>
+                    <span class="seal-tap-badge" data-i18n="seal_tap_badge">TAP TO OPEN</span>
+                </div>
+            </div>
+
+            <!-- "Click Here to Open..." call-to-action matching reference photo -->
+            <div class="handmade-open-prompt">
+                <span class="open-prompt-text" data-i18n="open_prompt_text">Click Here to Open...</span>
+                <div class="open-prompt-sparkles">✦</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Falling Petals & Fairytale Stardust -->
+    <div id="petals-container"></div>
+
+    <!-- ==========================================================================
+         2. MAIN PHYSICAL ROYAL INVITATION CARD (SHAHI NIMANTRAN PATRIKA)
+         ========================================================================== -->
+    <div class="physical-card-wrapper" id="main-card">
+        <div class="gold-leaf-overlay"></div>
+
+        <!-- Ornate Rajasthani Filigree Corners -->
+        <div class="ornate-corner corner-tl"></div>
+        <div class="ornate-corner corner-tr"></div>
+        <div class="ornate-corner corner-bl"></div>
+        <div class="ornate-corner corner-br"></div>
+
+
+        <!-- ==========================================================================
+             HERO SECTION (AUSPICIOUS INVOCATION & PROCLAMATION) - PAGES 1 & 2
+             ========================================================================== -->
+        <section id="hero" class="hero jain-theme-bg"
+            style="background-image: url('static/invitation/images/bg_full.png?v=2.0');">
+            <div class="hero-content" data-aos="zoom-in" data-aos-duration="1400">
+
+                <!-- Lord Ganesha in Palace Arch -->
+                <div class="ganesha-top" data-aos="fade-down" data-aos-delay="200">
+                    <img src="static/invitation/images/ganesha_lotus.png" alt="Lord Ganesha" class="ganesha-img">
+                </div>
+
+                <p class="cinzel shree-ganesh" data-i18n="shree_ganesh">|| SHREE SUNDHA MATAJI NAMAH || • || SHREE
+                    GANESHAYA NAMAH ||<br>|| SHREE UJJAINI VEER BHOMAJI || • || SHREE KSHETRAPAL NAMAH ||</p>
+                <h2 class="sub-title" data-i18n="hero_subtitle">Vakratunda Mahakaya Suryakoti Samaprabha<br>Nirvighnam
+                    Kuru Me Deva Sarvakaryeshu Sarvada ||</h2>
+                <h2 class="main-title bride-name" data-i18n="bride_name">KANARAM (KRISHNA)</h2>
+                <h2 class="main-title couple-connector" data-i18n="couple_connector">with</h2>
+                <h2 class="main-title groom-name" data-i18n="groom_name">RINKU KUMARI</h2>
+                <p class="hero-auspicious-tag" data-i18n="hero_tag">Mangal Parinayotsav Bandhan<br>Tuesday, 16 February
+                    2027<br>Bhinmal, Jalore (Raj.)</p>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             GRANDPARENTS & PARENTS PATRIKA SECTION - PAGES 3 & 4
+             ========================================================================== -->
+        <section id="story" class="section invitation-msg">
+            <div class="container" data-aos="fade-up">
+
+                <!-- Grandparents Blessing Card (Page 3) -->
+                <div class="grandparents-blessing-card" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="blessing-lotus-ornament">𑁍</span>
+                    <p class="blessing-lead-label" data-i18n="blessing_lead">By the Infinite Grace of Kuldevi Shree
+                        Sundha Mataji</p>
+                    <h3 class="grandparents-names" data-i18n="grandparents_names">Smt. Bhamri Devi (w/o Late Shree
+                        Tilaram ji Goyal)</h3>
+                    <p class="grandparents-request" data-i18n="grandparents_request">
+                        Cordially invite you with family to grace the auspicious wedding ceremony (Mangal Parinayotsav
+                        Bandhan) of their beloved grandson on Vikram Samvat 2083, Miti Magh Sudi 10, Tuesday, 16
+                        February 2027, and bless the newlyweds.
+                    </p>
+                    <!-- <div class="sadar-aamantran-calligraphy">
+                        <span>सादर आमंत्रण</span>
+                    </div>
+                    <p class="blessing-presence-note">
+                        "Your presence and blessings will make this celebration even more special for us"
+                    </p> -->
+                </div>
+
+                <!-- Couple Portrait in Ornate Frame -->
+                <div class="couple-ghibli-container" data-aos="zoom-in" data-aos-duration="1200">
+                    <img src="static/invitation/images/couple_ghibli.png" alt="Kanaram (Krishna) with Rinku Kumari"
+                        class="couple-img">
+                </div>
+
+                <!-- Parents Proclamation Block (Page 4) -->
+                <div class="parents-block">
+                    <!-- Groom's Parents -->
+                    <div class="parent-side" data-aos="fade-left" data-aos-duration="1000">
+                        <div class="family-crest-badge"><i class="fas fa-crown"></i></div>
+                        <h3 class="candidate-name" data-i18n="cand_groom">Kanaram (Krishna)</h3>
+                        <span class="relation" data-i18n="groom_relation">Beloved Son of</span>
+                        <span class="role" data-i18n="groom_parents">Smt. GUDIYA DEVI &amp;<br>Shree PARASMAL JI
+                            GOYAL</span>
+                    </div>
+
+                    <div class="vertical-divider"></div>
+
+                    <!-- Bride's Parents -->
+                    <div class="parent-side" data-aos="fade-right" data-aos-duration="1000">
+                        <div class="family-crest-badge"><i class="fas fa-crown"></i></div>
+                        <h3 class="candidate-name" data-i18n="cand_bride">Rinku Kumari</h3>
+                        <span class="relation" data-i18n="bride_relation">Beloved Daughter of</span>
+                        <span class="role" data-i18n="bride_parents">Smt. JASWANTI DEVI &amp;<br>Shree SURESH JI
+                            DHELARIYA-CHAUHAN</span>
+                    </div>
+                </div>
+
+                <p class="romantic-quote" data-aos="fade-up" data-i18n="romantic_quote">
+                    <span class="drop-cap">T</span>wo hearts, two families, one beautiful fairytale destiny. We warmly
+                    invite you to share our joy, shower your heartfelt blessings, and be an unforgettable part of our
+                    most sacred celebration.
+                </p>
+
+                <div class="story-highlight" style="margin-top: 20px;">
+                    <i class="fas fa-heart" style="color: var(--primary-color); font-size: 2rem;"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             INTERACTIVE ROYAL SCRATCH CARD SECTION (HIGH-LIGHT FEATURE)
+             ========================================================================== -->
+        <!-- ==========================================================================
+             INTERACTIVE ROYAL SCRATCH CARD SECTION (3 HEARTS: 21 • 12 • 26)
+             ========================================================================== -->
+        <section id="scratch-card" class="section scratch-card-section">
+            <div class="container" data-aos="fade-up">
+                <div class="scratch-card-wrapper">
+                    <div class="scratch-header-crest">⚜</div>
+                    <h2 class="scratch-card-title" data-i18n="scratch_title">The Royal Shubh Muhurat</h2>
+                    <p class="scratch-card-instructions" data-i18n="scratch_instructions">
+                        <span>✨</span> Scratch each golden heart to unveil our auspicious wedding date <span>✨</span>
+                    </p>
+
+                    <!-- The 3 Hearts Grid (16 • 02 • 27) -->
+                    <div class="scratch-hearts-stage">
+                        <!-- Heart 1: 16 (Day) -->
+                        <div class="scratch-heart-pod" id="heart-pod-0" data-idx="0"
+                            title="Scratch to reveal wedding day">
+                            <div class="heart-revealed-content">
+                                <span class="heart-date-number">16</span>
+                                <span class="heart-date-label" data-i18n="heart_lbl_0">DAY</span>
+                            </div>
+                            <canvas class="heart-scratch-canvas" id="heart-canvas-0"></canvas>
+                            <div class="heart-sparkle-marker">✦</div>
+                        </div>
+
+                        <!-- Heart 2: 02 (Month) -->
+                        <div class="scratch-heart-pod" id="heart-pod-1" data-idx="1"
+                            title="Scratch to reveal wedding month">
+                            <div class="heart-revealed-content">
+                                <span class="heart-date-number">02</span>
+                                <span class="heart-date-label" data-i18n="heart_lbl_1">FEB</span>
+                            </div>
+                            <canvas class="heart-scratch-canvas" id="heart-canvas-1"></canvas>
+                            <div class="heart-sparkle-marker">✦</div>
+                        </div>
+
+                        <!-- Heart 3: 27 (Year) -->
+                        <div class="scratch-heart-pod" id="heart-pod-2" data-idx="2"
+                            title="Scratch to reveal wedding year">
+                            <div class="heart-revealed-content">
+                                <span class="heart-date-number">27</span>
+                                <span class="heart-date-label" data-i18n="heart_lbl_2">2027</span>
+                            </div>
+                            <canvas class="heart-scratch-canvas" id="heart-canvas-2"></canvas>
+                            <div class="heart-sparkle-marker">✦</div>
+                        </div>
+                    </div>
+
+                    <!-- Auspicious Proclamation Revealed Below -->
+                    <!-- <div class="scratch-revealed-announcement" id="scratchAnnouncement">
+                        <p class="revealed-muhurat-badge"><i class="far fa-clock"></i> Hastamilap: Evening, Godhuli Bela
+                        </p>
+                        <p class="revealed-venue-badge"><i class="fas fa-map-marker-alt"></i> Opp. Medi Hospital, M.P.
+                            Road, Bhinmal, Jalore</p>
+                    </div> -->
+
+                    <!-- Interactive Controls -->
+                    <div class="scratch-card-actions">
+                        <button class="btn-scratch-reset" onclick="revealAllHearts()">
+                            <i class="fas fa-magic"></i> <span data-i18n="scratch_reveal_all">Reveal All</span>
+                        </button>
+                        <button class="btn-scratch-reset" onclick="resetAllHearts()">
+                            <i class="fas fa-redo"></i> <span data-i18n="scratch_again">Scratch Again</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fullscreen / Section Canvas for the BOOM OF FLOWERS Explosion -->
+            <canvas id="flower-boom-canvas" class="flower-boom-canvas"></canvas>
+        </section>
+
+        <!-- ==========================================================================
+             COUNTDOWN SECTION
+             ========================================================================== -->
+        <section class="countdown-section">
+            <div class="container">
+                <h3 class="countdown-title" data-aos="fade-down" data-i18n="countdown_title">Until the Royal
+                    Celebrations Begin</h3>
+                <div id="timer" class="timer-grid">
+                    <div class="timer-item" data-aos="flip-left" data-aos-delay="50">
+                        <span id="days">00</span>
+                        <label data-i18n="countdown_days">Days</label>
+                    </div>
+                    <div class="timer-item" data-aos="flip-left" data-aos-delay="150">
+                        <span id="hours">00</span>
+                        <label data-i18n="countdown_hours">Hours</label>
+                    </div>
+                    <div class="timer-item" data-aos="flip-left" data-aos-delay="250">
+                        <span id="minutes">00</span>
+                        <label data-i18n="countdown_minutes">Minutes</label>
+                    </div>
+                    <div class="timer-item" data-aos="flip-left" data-aos-delay="350">
+                        <span id="seconds">00</span>
+                        <label data-i18n="countdown_seconds">Seconds</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             EVENTS SECTION (THE ROYAL FESTIVITIES - 5 EVENTS) - PAGES 5, 6, 7, 8, 9
+             ========================================================================== -->
+        <!-- ==========================================================================
+             THE WEDDING ITINERARY TIMELINE (WITH ANIMATED VERTICAL CAR ROADWAY)
+             ========================================================================== -->
+        <section id="events" class="section events-itinerary-section">
+            <div class="container">
+                <div class="itinerary-header-crest" data-aos="fade-down">
+                    <span class="crest-heart">❤</span>
+                </div>
+                <h2 class="section-title" data-aos="fade-down" data-i18n="itinerary_title">The Wedding Itinerary</h2>
+                <p class="itinerary-tagline" data-aos="fade-up" data-i18n="itinerary_tagline">A Fairytale Journey Across
+                    Auspicious Celebrations</p>
+
+                <!-- Journey Navigation Controls -->
+                <div class="itinerary-controls" data-aos="fade-up" data-aos-delay="100">
+                    <button class="btn-itinerary-ctrl" onclick="driveCarPrev()" title="Previous Event">
+                        <i class="fas fa-chevron-up"></i> Previous Event
+                    </button>
+                    <button class="btn-itinerary-ctrl btn-drive-next" onclick="driveCarNext()"
+                        title="Drive Car to Next Event">
+                        <i class="fas fa-car-side"></i> Drive to Next Event <i class="fas fa-arrow-down"></i>
+                    </button>
+                    <button class="btn-itinerary-ctrl btn-tour-toggle" id="btnTourMode" onclick="toggleAutoTour()"
+                        title="Auto Tour Journey">
+                        <i class="fas fa-play" id="tourIcon"></i> <span id="tourText" data-i18n="tour_play">Play
+                            Journey</span>
+                    </button>
+                </div>
+
+                <!-- Vertical Itinerary Timeline Wrapper -->
+                <div class="vertical-timeline-wrapper" id="itineraryTimelineWrapper">
+                    <!-- Central Vertical Road Spine -->
+                    <div class="timeline-vertical-road">
+                        <div class="road-dashed-line"></div>
+                    </div>
+
+                    <!-- The Animated Vintage Wedding Car Driving Vertically Down -->
+                    <div class="vertical-wedding-car" id="weddingConvoyCar" onclick="driveCarNext()"
+                        title="Click to cruise to next event">
+                        <img src="static/invitation/images/royal_wedding_car_top.png" alt="Royal Wedding Car"
+                            class="car-vertical-img">
+                    </div>
+
+                    <!-- Timeline Rows (Alternating Right & Left) -->
+                    <div class="timeline-items-container">
+
+                        <!-- Event 1: Vinayak Pujan (Right Side) -->
+                        <div class="timeline-item item-right active" id="timeline-node-0"
+                            onclick="driveCarToStop(0, false)" data-aos="fade-left" data-aos-duration="900">
+                            <div class="timeline-milestone-marker">
+                                <div class="marker-dot">
+                                    <i class="fas fa-om" style="color: #d49814;"></i>
+                                </div>
+                                <div class="marker-branch-line"></div>
+                            </div>
+                            <div class="timeline-card">
+                                <span class="timeline-badge" data-i18n="event_1_badge">STOP 1 • SUNDAY, 14 FEB
+                                    2027</span>
+                                <h3 class="timeline-event-title" data-i18n="event_1_title">Vinayak Pujan</h3>
+                                <div class="timeline-meta">
+                                    <p class="meta-line" data-i18n="event_1_time"><i class="far fa-clock"></i> 9:00 AM
+                                    </p>
+                                    <p class="meta-line" data-i18n="event_1_venue"><i class="fas fa-map-marker-alt"></i>
+                                        Opp. Medi Hospital, M.P. Road, Bhinmal</p>
+                                </div>
+                                <div class="timeline-card-actions">
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); addEventToGoogleCalendar('vinayak')">
+                                        <i class="fab fa-google"></i> Google Calendar
+                                    </button>
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); downloadICalFile('vinayak')">
+                                        <i class="fas fa-calendar-plus"></i> Apple / Outlook
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Event 2: Haldi Rasam (Left Side) -->
+                        <div class="timeline-item item-left" id="timeline-node-1" onclick="driveCarToStop(1, false)"
+                            data-aos="fade-right" data-aos-duration="900">
+                            <div class="timeline-milestone-marker">
+                                <div class="marker-dot">
+                                    <i class="fas fa-sun" style="color: #d49814;"></i>
+                                </div>
+                                <div class="marker-branch-line"></div>
+                            </div>
+                            <div class="timeline-card">
+                                <span class="timeline-badge" data-i18n="event_2_badge">STOP 2 • SUNDAY, 14 FEB
+                                    2027</span>
+                                <h3 class="timeline-event-title" data-i18n="event_2_title">Haldi Rasam</h3>
+                                <div class="timeline-meta">
+                                    <p class="meta-line" data-i18n="event_2_time"><i class="far fa-clock"></i> 4:00 PM
+                                    </p>
+                                    <p class="meta-line" data-i18n="event_2_venue"><i class="fas fa-map-marker-alt"></i>
+                                        Opp. Medi Hospital, M.P. Road, Bhinmal</p>
+                                </div>
+                                <div class="timeline-card-actions">
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); addEventToGoogleCalendar('haldi')">
+                                        <i class="fab fa-google"></i> Google Calendar
+                                    </button>
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); downloadICalFile('haldi')">
+                                        <i class="fas fa-calendar-plus"></i> Apple / Outlook
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Event 3: Bandauli (Right Side) -->
+                        <div class="timeline-item item-right" id="timeline-node-2" onclick="driveCarToStop(2, false)"
+                            data-aos="fade-left" data-aos-duration="900">
+                            <div class="timeline-milestone-marker">
+                                <div class="marker-dot">
+                                    <i class="fas fa-music" style="color: #2e6046;"></i>
+                                </div>
+                                <div class="marker-branch-line"></div>
+                            </div>
+                            <div class="timeline-card">
+                                <span class="timeline-badge" data-i18n="event_3_badge">STOP 3 • MONDAY, 15 FEB
+                                    2027</span>
+                                <h3 class="timeline-event-title" data-i18n="event_3_title">Bandauli</h3>
+                                <div class="timeline-meta">
+                                    <p class="meta-line" data-i18n="event_3_time"><i class="far fa-clock"></i> 8:00 PM
+                                    </p>
+                                    <p class="meta-line" data-i18n="event_3_venue"><i class="fas fa-map-marker-alt"></i>
+                                        Opp. Medi Hospital, M.P. Road, Bhinmal</p>
+                                </div>
+                                <div class="timeline-card-actions">
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); addEventToGoogleCalendar('bandauli')">
+                                        <i class="fab fa-google"></i> Google Calendar
+                                    </button>
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); downloadICalFile('bandauli')">
+                                        <i class="fas fa-calendar-plus"></i> Apple / Outlook
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Event 4: Baraat Prasthan (Left Side) -->
+                        <div class="timeline-item item-left" id="timeline-node-3" onclick="driveCarToStop(3, false)"
+                            data-aos="fade-right" data-aos-duration="900">
+                            <div class="timeline-milestone-marker">
+                                <div class="marker-dot">
+                                    <i class="fas fa-bus" style="color: #6d3552;"></i>
+                                </div>
+                                <div class="marker-branch-line"></div>
+                            </div>
+                            <div class="timeline-card">
+                                <span class="timeline-badge" data-i18n="event_4_badge">STOP 4 • TUESDAY, 16 FEB
+                                    2027</span>
+                                <h3 class="timeline-event-title" data-i18n="event_4_title">Baraat Prasthan</h3>
+                                <div class="timeline-meta">
+                                    <p class="meta-line" data-i18n="event_4_time"><i class="far fa-clock"></i> 12:00 PM
+                                    </p>
+                                    <p class="meta-line" data-i18n="event_4_venue"><i class="fas fa-map-marker-alt"></i>
+                                        By Bus to Ummedabad (Shreeman Suresh ji Dhelariya-Chauhan)</p>
+                                </div>
+                                <div class="timeline-card-actions">
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); addEventToGoogleCalendar('baraat')">
+                                        <i class="fab fa-google"></i> Google Calendar
+                                    </button>
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); downloadICalFile('baraat')">
+                                        <i class="fas fa-calendar-plus"></i> Apple / Outlook
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Event 5: Hastamilap (Right Side) - Featured -->
+                        <div class="timeline-item item-right" id="timeline-node-4" onclick="driveCarToStop(4, false)"
+                            data-aos="fade-left" data-aos-duration="900">
+                            <div class="timeline-milestone-marker">
+                                <div class="marker-dot featured-dot">
+                                    <i class="fas fa-ring" style="color: #a32230;"></i>
+                                </div>
+                                <div class="marker-branch-line"></div>
+                            </div>
+                            <div class="timeline-card featured-card">
+                                <span class="timeline-badge featured" data-i18n="event_5_badge">STOP 5 • TUESDAY, 16 FEB
+                                    2027 • SHUBH VIVAH</span>
+                                <h3 class="timeline-event-title" data-i18n="event_5_title">Hastamilap</h3>
+                                <div class="timeline-meta">
+                                    <p class="meta-line" data-i18n="event_5_time"><i class="far fa-clock"></i> Evening –
+                                        Godhuli Bela</p>
+                                    <p class="meta-line" data-i18n="event_5_venue"><i class="fas fa-map-marker-alt"></i>
+                                        Ummedabad (Res. of Shreeman Suresh ji s/o Late Shree Basnaram ji
+                                        Dhelariya-Chauhan)</p>
+                                </div>
+                                <div class="timeline-card-actions">
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); addEventToGoogleCalendar('hastamilap')">
+                                        <i class="fab fa-google"></i> Google Calendar
+                                    </button>
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); downloadICalFile('hastamilap')">
+                                        <i class="fas fa-calendar-plus"></i> Apple / Outlook
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Event 6: Aashirwad Samaroh & Pratibhoj (Left Side) -->
+                        <div class="timeline-item item-left" id="timeline-node-5" onclick="driveCarToStop(5, false)"
+                            data-aos="fade-right" data-aos-duration="900">
+                            <div class="timeline-milestone-marker">
+                                <div class="marker-dot">
+                                    <i class="fas fa-glass-cheers" style="color: #7c3a5e;"></i>
+                                </div>
+                                <div class="marker-branch-line"></div>
+                            </div>
+                            <div class="timeline-card">
+                                <span class="timeline-badge" data-i18n="event_6_badge">STOP 6 • WEDNESDAY, 17 FEB 2027 •
+                                    RECEPTION</span>
+                                <h3 class="timeline-event-title" data-i18n="event_6_title">Aashirwad Samaroh &amp;
+                                    Pratibhoj</h3>
+                                <div class="timeline-meta">
+                                    <p class="meta-line" data-i18n="event_6_time"><i class="far fa-clock"></i> 8:00 PM
+                                        onwards (till your arrival)</p>
+                                    <p class="meta-line" data-i18n="event_6_venue"><i class="fas fa-map-marker-alt"></i>
+                                        Jeenagar Nyati Nohra, Fafariya Hanumanji, M.P. Road, Bhinmal</p>
+                                </div>
+                                <div class="timeline-card-actions">
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); addEventToGoogleCalendar('reception')">
+                                        <i class="fab fa-google"></i> Google Calendar
+                                    </button>
+                                    <button class="btn-cal-mini"
+                                        onclick="event.stopPropagation(); downloadICalFile('reception')">
+                                        <i class="fas fa-calendar-plus"></i> Apple / Outlook
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             GOYAL FAMILY BLESSINGS SECTION
+             ========================================================================== -->
+        <section id="family" class="section family-section">
+            <div class="container" data-aos="fade-up">
+                <div class="family-header-crest">
+                    <span class="crest-lotus">𑁍</span>
+                </div>
+                <h2 class="section-title family-main-title" data-i18n="family_title">Goyal Family</h2>
+                <p class="family-section-sub" data-i18n="family_sub">WITH BLESSINGS AND LOVE</p>
+
+                <div class="family-cards-grid">
+                    <!-- 1. Swagatkarta -->
+                    <div class="royal-family-card card-mauve" data-aos="fade-up" data-aos-delay="50">
+                        <div class="family-card-pill pill-mauve" data-i18n="pill_swagatkarta">SWAGATKARTA</div>
+                        <ul class="family-member-list">
+                            <li data-i18n="swagat_1">Smt. Geeta Devi – Shree Madanlal ji</li>
+                            <li data-i18n="swagat_2">Smt. Gudiya Devi – Shree Parasmal ji</li>
+                            <li data-i18n="swagat_3">Smt. Geeta Devi – Shree Natwarlal ji</li>
+                            <li data-i18n="swagat_4">Smt. Suki Devi – Shree Ramesh Kumar ji</li>
+                        </ul>
+                    </div>
+
+                    <!-- 2. Jamai Paksh -->
+                    <div class="royal-family-card card-sage" data-aos="fade-up" data-aos-delay="100">
+                        <div class="family-card-pill pill-sage" data-i18n="pill_jamai">JAMAI PAKSH</div>
+                        <ul class="family-member-list">
+                            <li data-i18n="jamai_1">Smt. Purki Devi – Hansaram Parmar</li>
+                            <li data-i18n="jamai_2">Smt. Badami Devi – Late Bhairaram ji Chitara</li>
+                            <li data-i18n="jamai_3">Smt. Meena Devi – Champalal ji Solanki</li>
+                            <li data-i18n="jamai_4">Smt. Dimple Kumari – Arvind Kumar ji Solanki</li>
+                        </ul>
+                    </div>
+
+                    <!-- 3. Nanihal Paksh -->
+                    <div class="royal-family-card card-sage" data-aos="fade-up" data-aos-delay="150">
+                        <div class="family-card-pill pill-sage" data-i18n="pill_nanihal">NANIHAL PAKSH</div>
+                        <p class="family-samdhi-text" data-i18n="nanihal_text">
+                            Late Parasmal ji, Bhanwarlal ji, Ganpat ji, Kaluram ji, Mularam ji, Lalaram ji, Mukesh
+                            Kumar ji, Arvind Kumar ji, Mahendra Kumar, Ashok Kumar, Raju, Rajkamal, Jitu, Rakesh,
+                            Ranjeet, Sunil, Manish, Hitesh, Chintu, Satish, Bharat
+                        </p>
+                    </div>
+
+                    <!-- 4. Sadu Paksh -->
+                    <div class="royal-family-card card-mauve" data-aos="fade-up" data-aos-delay="200">
+                        <div class="family-card-pill pill-mauve" data-i18n="pill_sadu">SADU PAKSH</div>
+                        <ul class="family-member-list">
+                            <li data-i18n="sadu_1">Dariya Devi – Ghanshyam ji Nadola, Sayla</li>
+                            <li data-i18n="sadu_2">Kamiya Devi – Jagdish ji Solanki, Balwara</li>
+                            <li data-i18n="sadu_3">Vimla Devi – Champalal ji Parmar, Bhinmal</li>
+                        </ul>
+                    </div>
+
+                    <!-- 5. Bhanej Paksh -->
+                    <div class="royal-family-card card-mauve" data-aos="fade-up" data-aos-delay="250">
+                        <div class="family-card-pill pill-mauve" data-i18n="pill_bhanej">BHANEJ PAKSH</div>
+                        <ul class="family-member-list">
+                            <li data-i18n="bhanej_1">Sanjay Parmar</li>
+                            <li data-i18n="bhanej_2">Jitendra Chitara</li>
+                            <li data-i18n="bhanej_3">Kamlesh Parmar</li>
+                            <li data-i18n="bhanej_4">Mukesh Chitara</li>
+                        </ul>
+                    </div>
+
+                    <!-- 6. Vishesh Aagrah -->
+                    <div class="royal-family-card card-sage" data-aos="fade-up" data-aos-delay="300">
+                        <div class="family-card-pill pill-sage" data-i18n="pill_vishesh_aagrah">VISHESH AAGRAH</div>
+                        <ul class="family-member-list">
+                            <li data-i18n="aagrah_1">Pradeep Goyal</li>
+                            <li data-i18n="aagrah_2">Montu Goyal</li>
+                            <li data-i18n="aagrah_3">Neelam (Nilu)</li>
+                            <li data-i18n="aagrah_4">Pooja Kumari</li>
+                        </ul>
+                    </div>
+
+                    <!-- 7. Vishesh Prarthi -->
+                    <div class="royal-family-card card-mauve" data-aos="fade-up" data-aos-delay="350">
+                        <div class="family-card-pill pill-mauve" data-i18n="pill_vishesh_prarthi">VISHESH PRARTHI</div>
+                        <ul class="family-member-list">
+                            <li data-i18n="prarthi_1">1. Pooja Devi – Rajesh Kumar</li>
+                            <li data-i18n="prarthi_2">2. Vikram Kumar Goyal</li>
+                            <li data-i18n="prarthi_3">3. Pradeep Kumar Goyal</li>
+                            <li data-i18n="prarthi_4">4. Ravi Kumar Goyal</li>
+                            <li data-i18n="prarthi_5">5. Kailash Kumar Goyal</li>
+                            <li data-i18n="prarthi_6">6. Montu Kumar Goyal</li>
+                            <li data-i18n="prarthi_7">7. Pramod Kumar Goyal</li>
+                        </ul>
+                    </div>
+
+                    <!-- 8. Meethi Manuhar -->
+                    <div class="royal-family-card card-sage" data-aos="fade-up" data-aos-delay="400">
+                        <div class="family-card-pill pill-sage" data-i18n="pill_sweet_req">MEETHI MANUHAR</div>
+                        <p class="family-samdhi-text" data-i18n="sweet_req_quote"
+                            style="font-style: italic; margin-bottom: 10px;">
+                            "Haldi hai chandan hai, rishton ka bandhan hai, mere bhai ki shaadi mein aapka abhinandan
+                            hai:"
+                        </p>
+                        <p class="family-names-inline" data-i18n="sweet_req_text">
+                            Neelam (Nilu), Pooja, Prince, Kartik, Virat, Dolly, Rahul, Himanshu, Khushi, Vansh,
+                            Divyansh, Lakshita, Piyu, Prakshi
+                        </p>
+                    </div>
+
+                    <!-- 9. Darshanabhilashi (Full width) -->
+                    <div class="royal-family-card card-special-full" data-aos="fade-up" data-aos-delay="450"
+                        style="max-width: 820px;">
+                        <div class="family-card-pill pill-mauve" data-i18n="pill_darshan">DARSHANABHILASHI</div>
+                        <p class="family-samdhi-text" data-i18n="darshan_text">
+                            Babulal ji, Shantilal ji, Kantilal ji, Madanlal, Suresh Kumar, Parasmal, Maganlal, Jagdish
+                            Kumar, Natwarlal, Dharmendra Kumar, Ramesh Kumar, Vinod Kumar, Jitendra Kumar, Ambalal,
+                            Vishnu Kumar, Ratanlal, Mukesh, Krishna, Pradeep Kumar, Manoj, Arvind, Naveen, Mahaveer,
+                            Rajesh Kumar, Vikram Kumar, Pradeep Kumar, Ravi Kumar, Kailash Kumar, Montu, Pramod Kumar,
+                            Prince, Kartik &amp; the entire Goyal Family.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Heart ornament & blessing line -->
+                <div class="family-blessing-footer" data-aos="zoom-in" data-aos-delay="450">
+                    <div class="family-ornament-line">
+                        <span class="ornament-wing">❧</span>
+                        <span class="ornament-heart">❤</span>
+                        <span class="ornament-wing">❧</span>
+                    </div>
+                    <p class="family-hindi-blessing" data-i18n="baraat_note">
+                        नोट :- बारात उम्मेदाबाद निवासी श्रीमान् सुरेशजी पुत्र स्व. श्री बसनारामजी ढेलरिया-चौहान के यहां
+                        बस द्वारा जायेगी।
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             DESTINATION SECTION (BHINMAL, JALORE)
+             ========================================================================== -->
+        <section id="venue" class="section venue"
+            style="background-image: url('static/invitation/images/destination_bg.png');">
+            <div class="venue-overlay"></div>
+            <div class="container" data-aos="fade-up">
+                <h2 class="section-title white" data-i18n="venue_section_title">Shubh Vivah Sthal &amp; Reception</h2>
+                <div class="venue-content">
+                    <div class="venue-info">
+                        <h3 data-i18n="venue_name">Goyal Residence &amp; Jeenagar Nyati Nohra</h3>
+                        <p class="venue-location" data-i18n="venue_location">
+                            <i class="fas fa-map-marker-alt" style="color: var(--secondary-color);"></i> Opp. Medi
+                            Hospital, M.P. Road, Bhinmal, Dist. Jalore (Raj.)
+                        </p>
+                        <p class="venue-desc" data-i18n="venue_desc">
+                            <strong>Shubh Vivah Sthal / Nimantrak:</strong> Shree Parasmal s/o Late Shree Tilaram ji
+                            Goyal, Opp. Medi Hospital, M.P. Road, Bhinmal, Dist. Jalore (Raj.).<br><br>
+                            <strong>Aashirwad Samaroh &amp; Pratibhoj (17 Feb 2027, 8:00 PM):</strong> Jeenagar Nyati
+                            Nohra, Fafariya Hanumanji, M.P. Road, Bhinmal.<br><br>
+                            <strong>Mob:</strong> 9413746898, 9887251453, 9462329335
+                        </p>
+                        <a href="https://www.google.com/maps/place/%E0%A4%9C%E0%A5%80%E0%A4%A8%E0%A4%97%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%9C+%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A4%BF+%E0%A4%A8%E0%A5%8B%E0%A4%B9%E0%A4%B0%E0%A4%BE,+Jeengar+samaj+nyati+nohra/@25.0149353,72.2693897,17z/data=!3m1!4b1!4m6!3m5!1s0x39436b005b1edec1:0x525627a7a9f1a76d!8m2!3d25.0149353!4d72.2693897!16s%2Fg%2F11yd8tfrjn?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+                            git init target="_blank" rel="noopener noreferrer" class="btn-venue-map"
+                            data-i18n="venue_map_btn">
+                            <i class="fas fa-location-arrow"></i> Navigate on Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             CORDIALLY INVITED & RSVP SECTION (IMAGE KEPT UNCHANGED)
+             ========================================================================== -->
+        <section id="rsvp" class="section blessings-rsvp-section">
+            <div class="container" data-aos="fade-up">
+
+                <!-- Cordially Invited Artwork Card (Image kept unchanged) -->
+                <div class="cordially-artwork-wrapper" data-aos="zoom-in" data-aos-duration="1000">
+                    <div class="cordially-artwork-frame">
+                        <img src="static/invitation/images/cordially_invited_card.jpg?v=2.0"
+                            alt="Cordially Invited - Goyal Family" class="cordially-artwork-img">
+                    </div>
+
+                    <!-- Updated Nimantrak Details -->
+                    <div class="grandparents-blessing-card" style="margin-top: 24px;" data-aos="fade-up"
+                        data-aos-delay="120">
+                        <span class="blessing-lotus-ornament">𑁍</span>
+                        <p class="blessing-lead-label" data-i18n="nimantrak_label">NIMANTRAK</p>
+                        <h3 class="grandparents-names" data-i18n="nimantrak_name">Shree Parasmal s/o Late Shree Tilaram
+                            ji Goyal</h3>
+                        <p class="grandparents-request" data-i18n="nimantrak_address">
+                            Opp. Medi Hospital, M.P. Road, Bhinmal, Dist. Jalore (Raj.)
+                        </p>
+                        <p class="grandparents-request" style="margin-top: 8px; font-weight: 600;">
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:9413746898" style="color: inherit; text-decoration: none;">9413746898</a>,
+                            <a href="tel:9887251453" style="color: inherit; text-decoration: none;">9887251453</a>,
+                            <a href="tel:9462329335" style="color: inherit; text-decoration: none;">9462329335</a>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- <h3 class="section-title" style="font-size: 1.8rem; margin-top: 40px;">Royal Shubhkaamnayein</h3> -->
+                <!-- <div class="blessings-wall-container">
+                    <p style="font-size: 1.05rem; color: #555; margin-bottom: 15px;">
+                        Send your auspicious wishes and generate your personalized Royal Shahi Entry Pass.
+                    </p> -->
+
+                <!-- Quick Blessing Selection Pills -->
+                <!-- <div class="blessings-presets">
+                        <button class="blessing-pill"
+                            onclick="selectBlessingPill(this, 'May your love shine brighter than gold for seven lifetimes!')">
+                            ✨ Eternal Love & Prosperity
+                        </button>
+                        <button class="blessing-pill"
+                            onclick="selectBlessingPill(this, 'Sadaa Saubhagya Raho! Heartiest congratulations to Kanaram (Krishna) & Rinku Kumari!')">
+                            🌸 Sadaa Saubhagya Raho
+                        </button>
+                        <button class="blessing-pill"
+                            onclick="selectBlessingPill(this, 'Jugal Jodi Amar Rahe! Wishing you endless bliss and togetherness.')">
+                            ⚜ Jugal Jodi Amar Rahe
+                        </button>
+                    </div> -->
+
+                <!-- Input Fields -->
+                <!-- <div class="blessing-input-group">
+                        <input type="text" id="guest-name-input" placeholder="Your Name / Family Name" required>
+                        <select id="guest-count-select"
+                            style="width:100%; padding:12px 15px; border:1px solid rgba(201,158,50,0.4); border-radius:6px; background:#fffdf9; margin-bottom:12px; font-family:inherit;">
+                            <option value="1 Guest">Attending: 1 Guest</option>
+                            <option value="2 Guests" selected>Attending: 2 Guests</option>
+                            <option value="3 Guests">Attending: 3 Guests</option>
+                            <option value="4+ Family">Attending: 4+ Family Members</option>
+                        </select>
+                        <textarea id="guest-blessing-text"
+                            placeholder="Write your heartfelt blessing or royal prayer for Kanaram (Krishna) & Rinku Kumari..."></textarea>
+                    </div>
+
+                    <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap;">
+                        <button class="btn-send-blessing" onclick="submitRoyalBlessing(event)">
+                            <i class="fas fa-heart"></i> Send Royal Blessing
+                        </button>
+                        <button class="btn-send-blessing"
+                            style="background:var(--gold-gradient); color:var(--primary-dark); border-color:var(--secondary-color);"
+                            onclick="openRoyalPassModal(event)">
+                            <i class="fas fa-ticket-alt"></i> Generate Royal Shahi Pass
+                        </button> -->
+                <!-- </div> -->
+
+                <!-- Live Stream of Sent Blessings -->
+                <div class="sent-blessings-stream" id="sent-blessings-stream">
+                    <div class="sent-blessing-card">
+                        <div class="sent-blessing-author" data-i18n="blessing_author">The Goyal &amp; Dhelariya-Chauhan
+                            Families
+                        </div>
+                        <div class="sent-blessing-text" data-i18n="blessing_text">"Goyal Parivar heartily welcomes you!
+                            With humble hearts, we eagerly await your gracious presence to bless the couple."</div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    </section>
+
+    <!-- ==========================================================================
+             FOOTER
+             ========================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="mandala-bottom">
+                <img src="static/invitation/images/pattern.png" alt="Pattern">
+            </div>
+            <p data-i18n="footer_text"
+                style="font-family: 'Cinzel', serif; letter-spacing: 2px; color: var(--primary-color); font-size: 0.95rem;">
+                Made with eternal love for Kanaram (Krishna) &amp; Rinku Kumari
+            </p>
+            <p class="tagline" data-i18n="footer_tagline">#KanaramWedsRinku</p>
+        </div>
+    </footer>
+
+    </div> <!-- End of Card Wrapper -->
+
+    <!-- ==========================================================================
+         ROYAL PASS MODAL
+         ========================================================================== -->
+    <div id="royal-pass-modal" class="royal-pass-modal" onclick="closeRoyalPassModal()">
+        <div class="royal-pass-card" onclick="event.stopPropagation()">
+            <button class="royal-pass-close" onclick="closeRoyalPassModal()">&times;</button>
+            <div class="royal-pass-crest">⚜</div>
+            <h3 class="royal-pass-header" data-i18n="royal_pass_header">Royal Shahi Entry Pass</h3>
+            <p class="royal-pass-sub" data-i18n="royal_pass_sub">KANARAM &amp; RINKU ROYAL WEDDING</p>
+
+            <div class="royal-pass-body">
+                <div id="pass-guest-name" class="pass-guest-name" data-i18n="pass_guest_name">Honoured Royal Guest</div>
+                <div id="pass-guest-meta" class="pass-guest-meta" data-i18n="pass_guest_meta">Reserved Entry: 2 Guests •
+                    Bhinmal, Dist. Jalore (Raj.)
+                </div>
+            </div>
+
+            <div class="royal-pass-qr">
+                <i class="fas fa-qrcode" style="font-size: 70px; color: var(--primary-color);"></i>
+            </div>
+
+            <p data-i18n="pass_quote" style="font-size: 0.85rem; color: #666; font-style: italic; margin-bottom: 15px;">
+                "Your presence is the most auspicious gift on our sacred union."
+            </p>
+
+            <button class="btn-cal" data-i18n="pass_print_btn"
+                style="background:var(--primary-color); color:var(--gold-bright); border:none; padding:8px 20px;"
+                onclick="window.print()">
+                <i class="fas fa-print"></i> Print / Save Royal Pass
+            </button>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         FLOATING AMBIANCE & MUSIC DOCK
+         ========================================================================== -->
+    <div class="floating-ambiance-dock">
+        <!-- Language Toggle Button -->
+        <button class="dock-btn" id="lang-dock-btn" onclick="toggleLanguage()"
+            title="हिन्दी में अनुवाद करें / Translate to Hindi">
+            <span class="dock-lang-icon" id="dockLangIcon">अ</span>
+        </button>
+        <!-- Re-open Envelope Button -->
+        <button class="dock-btn" id="reopen-envelope-btn" onclick="reopenEnvelope()" title="Re-open Royal Envelope">
+            <i class="fas fa-envelope-open-text"></i>
+        </button>
+
+        <!-- Music Toggle Button -->
+        <button class="dock-btn" id="music-dock-btn" onclick="toggleMusic()" title="Royal Sitar & Shehnai Music">
+            <i class="fas fa-music" id="music-icon"></i>
+        </button>
+    </div>
+
+    <!-- Background Audio: Pure Traditional Shehnai Wedding Music -->
+    <audio id="bg-music" loop preload="auto">
+        <source src="static/invitation/audio/shehnai.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 900,
+            once: true,
+            offset: 40
+        });
+    </script>
+
+    <!-- Custom JS -->
+    <script src="static/invitation/js/script.js?v=3.4"></script>
+</body>
+
+</html>
