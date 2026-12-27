@@ -10,7 +10,13 @@
         content="You are cordially invited to the royal wedding celebrations of Kanaram (Krishna) and Rinku Kumari from 14th to 17th February 2027 at Bhinmal, Dist. Jalore, Rajasthan. With the blessings of Smt. Bhamri Devi & Late Shree Tilaram ji Goyal.">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="{% static 'invitation/images/ganesha_clean.png' %}">
+    <link rel="icon" type="image/webp" href="{% static 'invitation/images/ganesha_clean.webp' %}">
+
+    <!-- Preload critical above-the-fold envelope & hero images -->
+    <link rel="preload" as="image" href="{% static 'invitation/images/bg_full.webp' %}" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="image" href="{% static 'invitation/images/ganesha_lotus.webp' %}" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="image" href="{% static 'invitation/images/gold_wax_seal_vt.webp' %}" type="image/webp">
+    <link rel="preload" as="image" href="{% static 'invitation/images/white_rose_gold_bouquet.webp' %}" type="image/webp">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,8 +82,8 @@
                 <!-- Invitation Card Peeking Inside & Sliding Up -->
                 <div class="handmade-card-peeking" id="handmadeCardPeeking">
                     <div class="peeking-card-content">
-                        <img src="{% static 'invitation' %}/images/ganesha_clean.png" alt="Lord Ganesha"
-                            class="peeking-ganesha">
+                        <img src="{% static 'invitation' %}/images/ganesha_clean.webp" alt="Lord Ganesha"
+                            class="peeking-ganesha" decoding="async">
                         <p class="peeking-invocation" data-i18n="peeking_invocation">|| SHREE GANESHAYA NAMAH ||</p>
                         <h2 class="peeking-couple" data-i18n="peeking_couple">KANARAM &amp; RINKU</h2>
                         <p class="peeking-tag" data-i18n="peeking_tag">The Royal Wedding Invitation</p>
@@ -91,12 +97,12 @@
 
                 <!-- Botanical Corner Florals (White Roses, Peonies & Gold Leaves) -->
                 <div class="envelope-floral-corner floral-bl">
-                    <img src="{% static 'invitation' %}/images/white_rose_gold_bouquet.png"
-                        alt="White Rose & Gold Floral Accent" class="floral-img">
+                    <img src="{% static 'invitation' %}/images/white_rose_gold_bouquet.webp"
+                        alt="White Rose & Gold Floral Accent" class="floral-img" decoding="async">
                 </div>
                 <div class="envelope-floral-corner floral-tr">
-                    <img src="{% static 'invitation' %}/images/white_rose_gold_bouquet.png"
-                        alt="White Rose & Gold Floral Accent" class="floral-img tr-rotate">
+                    <img src="{% static 'invitation' %}/images/white_rose_gold_bouquet.webp"
+                        alt="White Rose & Gold Floral Accent" class="floral-img tr-rotate" decoding="async">
                 </div>
 
                 <!-- 3D Top Flap (Folds Open Upwards in 3D!) -->
@@ -112,8 +118,8 @@
                 <!-- Authentic Molten Gold Wax Seal (image kept unchanged) -->
                 <div id="royal-wax-seal" class="handmade-vt-wax-seal"
                     onclick="event.stopPropagation(); openInvitation();" title="Tap to Break Wax Seal & Open">
-                    <img src="{% static 'invitation' %}/images/gold_wax_seal_vt.png" alt="Royal Wax Seal"
-                        class="wax-seal-img">
+                    <img src="{% static 'invitation' %}/images/gold_wax_seal_vt.webp" alt="Royal Wax Seal"
+                        class="wax-seal-img" fetchpriority="high" decoding="async">
                     <div class="seal-halo-pulse"></div>
                     <span class="seal-tap-badge" data-i18n="seal_tap_badge">TAP TO OPEN</span>
                 </div>
@@ -147,13 +153,13 @@
              HERO SECTION (AUSPICIOUS INVOCATION & PROCLAMATION) - PAGES 1 & 2
              ========================================================================== -->
         <section id="hero" class="hero jain-theme-bg"
-            style="background-image: url('{% static 'invitation/images/bg_full.png' %}?v=2.0');">
+            style="background-image: url('{% static 'invitation/images/bg_full.webp' %}');">
             <div class="hero-content" data-aos="zoom-in" data-aos-duration="1400">
 
                 <!-- Lord Ganesha in Palace Arch -->
                 <div class="ganesha-top" data-aos="fade-down" data-aos-delay="200">
-                    <img src="{% static 'invitation/images/ganesha_lotus.png' %}" alt="Lord Ganesha"
-                        class="ganesha-img">
+                    <img src="{% static 'invitation/images/ganesha_lotus.webp' %}" alt="Lord Ganesha"
+                        class="ganesha-img" fetchpriority="high" decoding="async">
                 </div>
 
                 <p class="cinzel shree-ganesh" data-i18n="shree_ganesh">|| SHREE SUNDHA MATAJI NAMAH || • || SHREE
@@ -196,8 +202,8 @@
 
                 <!-- Couple Portrait in Ornate Frame -->
                 <div class="couple-ghibli-container" data-aos="zoom-in" data-aos-duration="1200">
-                    <img src="{% static 'invitation/images/couple_ghibli.png' %}"
-                        alt="Kanaram (Krishna) with Rinku Kumari" class="couple-img">
+                    <img src="{% static 'invitation/images/couple_ghibli.webp' %}"
+                        alt="Kanaram (Krishna) with Rinku Kumari" class="couple-img" loading="lazy" decoding="async">
                 </div>
 
                 <!-- Parents Proclamation Block (Page 4) -->
@@ -379,8 +385,8 @@
                     <!-- The Animated Vintage Wedding Car Driving Vertically Down -->
                     <div class="vertical-wedding-car" id="weddingConvoyCar" onclick="driveCarNext()"
                         title="Click to cruise to next event">
-                        <img src="{% static 'invitation/images/royal_wedding_car_top.png' %}" alt="Royal Wedding Car"
-                            class="car-vertical-img">
+                        <img src="{% static 'invitation/images/royal_wedding_car_top.webp' %}" alt="Royal Wedding Car"
+                            class="car-vertical-img" loading="lazy" decoding="async">
                     </div>
 
                     <!-- Timeline Rows (Alternating Right & Left) -->
@@ -722,7 +728,7 @@
              DESTINATION SECTION (BHINMAL, JALORE)
              ========================================================================== -->
         <section id="venue" class="section venue"
-            style="background-image: url('{% static 'invitation/images/destination_bg.png' %}');">
+            style="background-image: url('{% static 'invitation/images/destination_bg.webp' %}');">
             <div class="venue-overlay"></div>
             <div class="container" data-aos="fade-up">
                 <h2 class="section-title white" data-i18n="venue_section_title">Shubh Vivah Sthal &amp; Reception</h2>
@@ -758,8 +764,8 @@
                 <!-- Cordially Invited Artwork Card (Image kept unchanged) -->
                 <div class="cordially-artwork-wrapper" data-aos="zoom-in" data-aos-duration="1000">
                     <div class="cordially-artwork-frame">
-                        <img src="{% static 'invitation/images/cordially_invited_card.jpg' %}?v=2.0"
-                            alt="Cordially Invited - Goyal Family" class="cordially-artwork-img">
+                        <img src="{% static 'invitation/images/cordially_invited_card.webp' %}"
+                            alt="Cordially Invited - Goyal Family" class="cordially-artwork-img" loading="lazy" decoding="async">
                     </div>
 
                     <!-- Updated Nimantrak Details -->
@@ -848,7 +854,7 @@
     <footer class="footer">
         <div class="container">
             <div class="mandala-bottom">
-                <img src="{% static 'invitation/images/pattern.png' %}" alt="Pattern">
+                <img src="{% static 'invitation/images/pattern.webp' %}" alt="Pattern" loading="lazy" decoding="async">
             </div>
             <p data-i18n="footer_text"
                 style="font-family: 'Cinzel', serif; letter-spacing: 2px; color: var(--primary-color); font-size: 0.95rem;">
@@ -914,7 +920,7 @@
     </div>
 
     <!-- Background Audio: Pure Traditional Shehnai Wedding Music -->
-    <audio id="bg-music" loop preload="auto">
+    <audio id="bg-music" loop preload="none">
         <source src="{% static 'invitation' %}/audio/shehnai.mp3" type="audio/mpeg">
     </audio>
 
